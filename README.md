@@ -41,7 +41,7 @@ Dotfiles para Hyprland sobre CachyOS/Arch, con una capa de desarrollo asistido p
 - **Servicios en Lua** para Hyprland (reloj, notificaciones, bienvenida, etc.) y windowrules con `hyprland.lib.rules`.
 - **Herramientas incluidas**: grabador de pantalla (gpu-screen-recorder), capturas con grimblast, OCR/QR, portapapeles, pomodoro, gestión de procesos, cambio de idioma en vivo.
 
-### [B2C_MercyVentas_DavidPeralta](https://github.com/David-Peralta-Rd/cr-B2C_MercyVentas) — inventario y ventas *(en desarrollo)*
+### [B2C-MercyVentas](https://github.com/David-Peralta-Rd/B2B-MercyVentas) — inventario y ventas *(en desarrollo)*
 Backend Django + Django Ninja + PostgreSQL 18 y frontend Streamlit desacoplados, orquestados con Docker Compose en entornos de producción y desarrollo.
 
 - Builds **multi-stage con `uv`**, usuario no root y healthchecks por servicio.
